@@ -30,6 +30,7 @@ Numerous outbreaks linked to *Salmonella* Agona have been associated with a vari
 
 | Year | Location | Associated source | Number of cases |
 | --- | --- | --- | --- |
+| 2026 | US: multistate | [Alfalfa sprouts](https://www.fda.gov/food/outbreaks-foodborne-illness/outbreak-investigation-shiga-toxin-producing-e-coli-salmonella-sprouts-august-2026) | 13<sup>1<sup>|
 | 2026 | US: multistate | [Alfalfa sprouts](https://www.foodsafetynews.com/2026/11/cdc-declares-end-to-outbreak-traced-to-sprouts-fda-still-refuses-to-name-seed-supplier/) | 13 |
 | 2022-2024 | Germany | [Döner kebab](https://pubmed.ncbi.nlm.nih.gov/42849566/) | 60 |
 | 2022 | Europe: multi-country | [Cucumbers](https://www.foodsafetynews.com/2022/12/cucumbers-linked-to-multi-country-salmonella-outbreak/) | 72 |
@@ -40,6 +41,7 @@ Numerous outbreaks linked to *Salmonella* Agona have been associated with a vari
 | 2002 | Germany | [Tea, aniseed herbal](https://pmc.ncbi.nlm.nih.gov/articles/PMC3371796/) | 42 |
 | 1998 | US: multistate | [Toasted Oats Cereal](https://www.cdc.gov/mmwr/preview/mmwrhtml/00053368.htm) | 209 |
 
+<sup>1<sup>Within 77-case outbreak that also involved Shiga toxin-producing *E. coli*, 3 were co-infections with *E. coli*
 ## Animal Outbreaks
 
 There have been no recent animal outbreaks linked to this serovar.
