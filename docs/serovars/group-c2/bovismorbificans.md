@@ -30,6 +30,7 @@ There are multiple outbreaks associated with serovar Bovismorbificans. Here we r
 
 | Year | Location | Associated source | Number of cases |
 | --- | --- | --- | --- |
+| 2026 | US: multistate | [Broccoli sprouts and microgreens](https://www.fda.gov/food/outbreaks-foodborne-illness/outbreak-investigation-salmonella-sprouts-september-2026) | 34 |
 | 2026 | Europe: multi-country | [Alfalfa sprouted seeds](https://pubmed.ncbi.nlm.nih.gov/42453129/) | 109 |
 | 2022 | Greece | [Tap water](<https://www.mdpi.com/1660-4601/21/2/167#:~:text=Results:%20We%20identified%2033%20cases%20(median%20age:,tap%20water%20samples%20had%20identical%20PFGE%20profiles.>) | 33 |
 | 2020 | France | [Dried pork sausages](https://pmc.ncbi.nlm.nih.gov/articles/PMC9837855/) | 33 |
@@ -80,3 +81,4 @@ Multiple recalls were reported. Here we selected two as examples.
 14. [https://pubmed.ncbi.nlm.nih.gov/21933168/](https://pubmed.ncbi.nlm.nih.gov/21933168/)
 15. [https://pubmed.ncbi.nlm.nih.gov/42453129/](https://pubmed.ncbi.nlm.nih.gov/42453129/)
 16. [https://www.foodsafetynews.com/2026/09/idaho-company-recalls-sprouts-linked-to-salmonella-outbreak/](https://www.foodsafetynews.com/2026/09/idaho-company-recalls-sprouts-linked-to-salmonella-outbreak/)
+17. [https://www.fda.gov/food/outbreaks-foodborne-illness/outbreak-investigation-salmonella-sprouts-september-2026](https://www.fda.gov/food/outbreaks-foodborne-illness/outbreak-investigation-salmonella-sprouts-september-2026)

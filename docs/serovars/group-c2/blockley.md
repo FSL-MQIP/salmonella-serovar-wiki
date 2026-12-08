@@ -14,7 +14,7 @@
 
 ## Genetic Characteristics
 
-Serovar Blockley has been found to be [polyphyletic](https://www.frontiersin.org/journals/microbiology/articles/10.3389/fmicb.2025.1547190/full) with three lineages identified. [Izumiya](https://pubmed.ncbi.nlm.nih.gov/39540775/) et al. found that 264 Blockley isolates can be classified to 10 distinct groups (BAPS A to BAPS J), further categorized into two lineages, R and S. Lineage R was made of six BAPS clusters (BAPSs A-F), primarily found in Africa and Asia, all of which possessed the azithromycin resistance gene mph(A) and other resistance patterns. Lineage R was found to harbor a genomic island with *mph(A*), *aph(3')-Ia*, *aph(3")-Ib*, *aph(6)-Id*, and *tet(A*).
+Serovar Blockley has been found to be [polyphyletic](https://www.frontiersin.org/journals/microbiology/articles/10.3389/fmicb.2025.1547190/full) with three lineages identified. [Izumiya](https://pubmed.ncbi.nlm.nih.gov/39540775/) et al. found that 264 Blockley isolates can be classified to 10 distinct groups (BAPS A to BAPS J), further categorized into two lineages, R and S. Lineage R was made of six BAPS clusters (BAPSs A-F), primarily found in Africa and Asia, all of which possessed the azithromycin resistance gene mph(A) and other resistance patterns. Lineage R was found to harbor a genomic island with *mph(A*), *aph(3')-Ia*, *aph(3")-Ib*, *aph(6)-Id*, and *tet(A*). A [One Health genomic surveillance study in Japan](https://pubmed.ncbi.nlm.nih.gov/43108074/) identified closely related human- and food-derived serovar Blockley isolates carrying *bla*<sub>CTX-M-15</sub> at pairwise distances of 6-10 SNPs, indicating that resistant Blockley strains are shared between the food and human sectors.
 
 ## Animal Reservoir
 
@@ -58,3 +58,4 @@ There have been no recent recalls linked to this serovar.
 8. [https://wwwnc.cdc.gov/eid/article/6/1/00-0111_article](https://wwwnc.cdc.gov/eid/article/6/1/00-0111_article)
 9. [https://jamanetwork.com/journals/jama/article-abstract/336687](https://jamanetwork.com/journals/jama/article-abstract/336687)
 10. [https://pubmed.ncbi.nlm.nih.gov/42852521/](https://pubmed.ncbi.nlm.nih.gov/42852521/)
+11. [https://pubmed.ncbi.nlm.nih.gov/43108074/](https://pubmed.ncbi.nlm.nih.gov/43108074/)
