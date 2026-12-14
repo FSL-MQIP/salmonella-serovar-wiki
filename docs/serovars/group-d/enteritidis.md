@@ -18,6 +18,8 @@ This serovar is further classified according to the susceptibility to typing pha
 
 A [NARMS analysis of 65,052 US human and poultry isolates (2013-2024)](https://pubmed.ncbi.nlm.nih.gov/43073473/) found that 31% carried the GyrA D87Y substitution conferring decreased susceptibility to ciprofloxacin, and that 96% of these belonged to NCBI SNP cluster PDS000065758 (strain SE65758-D87Y); this strain has replaced previously circulating Enteritidis strains in poultry and human and poultry isolates were genetically indistinguishable, and leading outbreak sources were chicken, shell eggs, and backyard poultry contact.
 
+A [screen of 33,831 U.S. *Salmonella* Enteritidis genomes (1950–2025)](https://pubmed.ncbi.nlm.nih.gov/43176037/) resolved three major clades: Clade 1, human-associated and consistent with international food sources, carrying diverse quinolone/fluoroquinolone resistance markers; Clade 2, largely susceptible and representing the pre-2015 U.S. poultry- and human-associated endemic population; and Clade 3, poultry- and human-associated and dominated by a single *gyrA* D87Y determinant, which expanded after 2015.
+
 ## Animal Reservoir
 
 [Chicken](https://pubmed.ncbi.nlm.nih.gov/15095196/) is the main reservoir. Serovar Enteritidis is also found in [low percentage (<1%) in turkey, cattle](<https://www.ncbi.nlm.nih.gov/pathogens/isolates/#(taxgroup_name:%22Salmonella%20enterica%22)%20AND%20computed_types:(%22serotype=Enteritidis%22)>), and [dogs](https://doi.org/10.1111/zph.13174).
@@ -130,3 +132,4 @@ There are numerous recalls linked to *Salmonella* Enteritidis. The majority of t
 40. [https://pubmed.ncbi.nlm.nih.gov/42944735/](https://pubmed.ncbi.nlm.nih.gov/42944735/)
 41. [https://www.foodsafetynews.com/2026/11/spotlight-on-salmonella-outbreaks-at-escaide/](https://www.foodsafetynews.com/2026/11/spotlight-on-salmonella-outbreaks-at-escaide/)
 42. [https://pubmed.ncbi.nlm.nih.gov/43073473/](https://pubmed.ncbi.nlm.nih.gov/43073473/)
+43. [https://pubmed.ncbi.nlm.nih.gov/43176037/](https://pubmed.ncbi.nlm.nih.gov/43176037/)
