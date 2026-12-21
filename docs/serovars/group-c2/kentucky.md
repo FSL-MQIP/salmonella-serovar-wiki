@@ -32,6 +32,7 @@ Human outbreaks associated with serovar Kentucky are rare. Here we described one
 
 | Year | Location | Associated source | Number of cases |
 | --- | --- | --- | --- |
+| 2026 | China | [banquet food](https://pubmed.ncbi.nlm.nih.gov/43208141/)<sup>25</sup> | 18 |
 | 2026 | US: multistate | [Moringa powder capsules](https://www.fda.gov/food/outbreaks-foodborne-illness/outbreak-investigation-extensively-drug-resistant-salmonella-moringa-powder-february-2026)<sup>1</sup> | 10 |
 | 2016 | US: multistate | [Alfalfa sprouts](https://archive.cdc.gov/#/details?url=https://www.cdc.gov/salmonella/muenchen-02-16/index.html)<sup>2</sup> | 1 |
 
@@ -93,4 +94,5 @@ Human outbreaks associated with serovar Kentucky are rare. Here we described one
 22. [https://webgate.ec.europa.eu/rasff-window/screen/notification/416870](https://webgate.ec.europa.eu/rasff-window/screen/notification/416870)
 23. [https://webgate.ec.europa.eu/rasff-window/screen/notification/494162](https://webgate.ec.europa.eu/rasff-window/screen/notification/494162)
 24. [https://www.fda.gov/food/outbreaks-foodborne-illness/outbreak-investigation-extensively-drug-resistant-salmonella-moringa-powder-february-2026](https://www.fda.gov/food/outbreaks-foodborne-illness/outbreak-investigation-extensively-drug-resistant-salmonella-moringa-powder-february-2026)
+25. [https://pubmed.ncbi.nlm.nih.gov/43208141/](https://pubmed.ncbi.nlm.nih.gov/43208141/)
 

@@ -30,6 +30,7 @@ Several outbreaks have been associated with *S.* Paratyphi B.
 
 | Year | Location | Associated source | Number of cases |
 | --- | --- | --- | --- |
+| 2024-2025 | US: Multistate | [Feeder rodents](https://pubmed.ncbi.nlm.nih.gov/43214376/) | 28 |
 | 2015 | US: Multistate | [Sprouted nut butter spread](https://archive.cdc.gov/www_cdc_gov/salmonella/paratyphi-b-12-15/index.html) | 13 |
 | 2015 | US: Multistate | [Frozen raw tuna](https://archive.cdc.gov/www_cdc_gov/salmonella/paratyphi-b-05-15/index.html) | 65 |
 | 2012 | US: Multistate | [Tempeh](https://www.foodsafetynews.com/2012/05/rare-salmonella-paratyphi-outbreak-grows-as-investigation-continues/) | 63 |
@@ -74,4 +75,5 @@ There have been no recent animal outbreaks linked to this serovar.
 15. [https://webgate.ec.europa.eu/rasff-window/screen/notification/614380](https://webgate.ec.europa.eu/rasff-window/screen/notification/614380)
 16. [https://webgate.ec.europa.eu/rasff-window/screen/notification/467929](https://webgate.ec.europa.eu/rasff-window/screen/notification/467929)
 17. [https://archive.cdc.gov/www_cdc_gov/salmonella/paratyphi-b-12-15/advice.html](https://archive.cdc.gov/www_cdc_gov/salmonella/paratyphi-b-12-15/advice.html)
+18. [https://pubmed.ncbi.nlm.nih.gov/43214376/](https://pubmed.ncbi.nlm.nih.gov/43214376/)
 

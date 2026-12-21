@@ -54,3 +54,4 @@ There have been no recent border rejections linked to this serovar.
 3. [https://journals.asm.org/doi/10.1128/jcm.40.12.4802-4803.2002](https://journals.asm.org/doi/10.1128/jcm.40.12.4802-4803.2002)
 4. [https://www.cdc.gov/salmonella/outbreaks/oysters-12-25/index.html](https://www.cdc.gov/salmonella/outbreaks/oysters-12-25/index.html)
 5. [https://www.foodsafetynews.com/2026/10/more-than-2-dozen-patients-identified-in-outbreak-linked-to-oysters/](https://www.foodsafetynews.com/2026/10/more-than-2-dozen-patients-identified-in-outbreak-linked-to-oysters/)
+6. [https://www.foodsafetynews.com/2026/12/cdc-reports-oyster-outbreak-is-over/](https://www.foodsafetynews.com/2026/12/cdc-reports-oyster-outbreak-is-over/)
